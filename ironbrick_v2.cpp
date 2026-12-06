@@ -2,8 +2,8 @@
 #include "Arduino.h>
 
 namespace {
-constexpr byte leftIn1 = 3, leftIn2 = 5;
-constexpr byte rightIn1 = 6, rightIn2 = 11;
+constexpr byte leftIn1 = 6, leftIn2 = 11;
+constexpr byte rightIn1 = 3, rightIn2 = 5;
 
 void drive(byte in1, byte in2, float percent) {
     percent = constrain(percent, -100.0f, 100.0f);
